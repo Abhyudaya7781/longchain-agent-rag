@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual envs
+.venv/
+.venv310/
+venv/
+env/
+ENV/
+env.bak/
+
+# IDE
+.vscode/
+.idea/
+
+# Python caches
+.ipynb_checkpoints
+
+# Hugging Face / model caches (local home cache is ok)
+.cache/
+huggingface_hub/
+
+# Faiss / model / large data you DON'T want in Git
+data/faiss_store/
+*.db
+*.sqlite
+*.pt
+*.bin
+
+# System files
+.DS_Store
+Thumbs.db
