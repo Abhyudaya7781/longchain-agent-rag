@@ -1,0 +1,4 @@
+Salary Cleaning Notes
+--------------------
+When cleaning salary fields, convert to numeric using pd.to_numeric with errors='coerce',
+drop currency symbols, and fill missing values using the median of the column. Detect anomalies using IQR method.

@@ -1,0 +1,5 @@
+ETL Pipeline Overview
+---------------------
+The ETL pipeline ingests CSV data, cleans fields, fills missing values with medians,
+normalizes dates with pandas.to_datetime, and computes derived features such as years_with_company.
+It uses Pandera for schema validation and SQLAlchemy to write to SQLite or MySQL.
